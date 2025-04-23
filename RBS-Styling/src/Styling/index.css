@@ -1,0 +1,40 @@
+body {
+  background-color: rgb(255, 255, 255);
+}
+
+.bg-body-tertiary {
+  background-color: rgb(167, 230, 161) !important;
+}
+
+#Navbar {
+  background-color: rgb(137, 226, 233) !important;
+;
+}
+
+Navbar {
+  background-color: rgb(51, 42, 182) !important;
+
+}
+
+.Navbar {
+  background-color: rgb(88, 86, 59) !important;
+
+}
+
+.Navibar {
+  background-color: rgb(73, 14, 107) !important;
+}
+
+.Home h1 {
+  color: rgb(223, 190, 197);
+  font-weight: bolder;
+  font-size: 2.5rem;
+  text-align: center;
+}
+
+.Home p {
+  color: rgb(70, 214, 101);
+  font-weight: bold;
+  font-size: 1.5rem;
+  text-align: center;
+}
